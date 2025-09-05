@@ -9,6 +9,14 @@ function agregarAmigo(){
     if (nombre !== ""){
         amigos.push(nombre);
         campoTexto.value = "";
+        let listaExistente = document.getElementById('listaAmigos');
+        listaExistente.innerHTML = "";
+
+        for(i = 0; i < amigos.length; i++){
+            let li = document.createElement("ul");
+            li.textContent = amigos[i];
+            listaExistente.appendChild(li);
+        }
 
     } else{
         alert("Por Favor, Inserte un Nombre");
