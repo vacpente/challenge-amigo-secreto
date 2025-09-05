@@ -22,3 +22,15 @@ function agregarAmigo(){
         alert("Por Favor, Inserte un Nombre");
     }
 }
+
+function sortearAmigo(){
+    if(amigos.length === 0){
+        document.getElementById('resultado').textContent = "No hay amigos en la lista";
+        return;
+    } else {
+        let listaExistente = document.getElementById('resultado');
+        let amigoSorteado = Math.floor(Math.random()*amigos.length);
+        let ganador = amigos[amigoSorteado];
+        document.getElementById('resultado').textContent = "el ganador es " + ganador;
+    }
+}
